@@ -1,1 +1,2 @@
-Welcome to the inhatc-24-1 wiki!
+## 카메라 모듈
+OpenCV 활용한 성별판단
